@@ -1,6 +1,6 @@
 # Mi Casa CUBE
 
-Web estática con la experiencia de construir y mejorar una vivienda prefabricada CUBE: decisiones, plazos, gastos, calefacción, fotovoltaica, domótica y vehículo eléctrico.
+Web estática con la experiencia de construir y mejorar una vivienda prefabricada CUBE: decisiones, plazos, gastos, calefacción, fotovoltaica y domótica.
 
 Sitio publicado: [https://micasacube.com](https://micasacube.com)
 
@@ -10,7 +10,6 @@ Sitio publicado: [https://micasacube.com](https://micasacube.com)
 - [Calefacción](https://micasacube.com/calefaccion/): ACS y calefacción por bomba de aerotermia, termostato, válvulas y derivador de excedentes.
 - [Fotovoltaica](https://micasacube.com/fotovoltaica/): instalación de autoconsumo con vertido cero, sin baterías, y compensación de excedentes.
 - [Domótica](https://micasacube.com/domotica/): unificación de dispositivos con Domoticz, red MikroTik y automatizaciones.
-- [Vehículo eléctrico](https://micasacube.com/ev/): historia de los vehículos eléctricos y su recarga. Sección en construcción.
 
 ## Estructura del repositorio
 
@@ -22,8 +21,7 @@ Sitio publicado: [https://micasacube.com](https://micasacube.com)
 ├── images/
 ├── calefaccion/
 ├── fotovoltaica/
-├── domotica/
-└── ev/
+└── domotica/
 ```
 
 Cada sección tiene su propio `index.html` y su carpeta `images/`. La cabecera y el menú son comunes a todas las páginas.
